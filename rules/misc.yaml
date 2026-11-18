@@ -9,6 +9,6 @@ payload:
   - DOMAIN-SUFFIX,livejournal.com
   - DOMAIN-SUFFIX,zerkalo.io
   - DOMAIN-SUFFIX,bbc.com
-  - DOMAIN,radar.cloudflare.com
+  - DOMAIN-SUFFIX,radar.cloudflare.com
   # ChatGPT sites are hosted on *.*.chatgpt.site
   - DOMAIN-SUFFIX,chatgpt.site,PROXY

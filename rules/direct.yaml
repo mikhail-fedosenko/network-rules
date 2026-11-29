@@ -1,0 +1,3 @@
+payload:
+  # make connection to Surfshark VPN servers direct (it will be VPN anyway):
+  - DOMAIN-SUFFIX,prod.surfshark.com

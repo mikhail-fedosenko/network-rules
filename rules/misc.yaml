@@ -13,3 +13,4 @@ payload:
   # ChatGPT sites are hosted on *.*.chatgpt.site
   - DOMAIN-SUFFIX,chatgpt.site
   - DOMAIN-SUFFIX,mediazonaby.com
+  - DOMAIN-SUFFIX,tvrain.tv
